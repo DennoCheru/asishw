@@ -132,7 +132,7 @@ body {
 
 .quote h2 {
     font-size: 36px;
-    font-style: italic #1F2937;
+    font-style:#1F2937;
     font: 300;
 }
 
@@ -140,4 +140,31 @@ body {
     font-style: italic;
     text-align: right;
 
+}
+
+.cta {
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #3882F6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cta-text,
+.cta-button {
+    flex: 1;
+    }
+    
+.cta-button {
+    text-align: center;
+}
+.cta-button button {
+    background-color: #3882F6;
+    border: 1px solid #fff;
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
 }
