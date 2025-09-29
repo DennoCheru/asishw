@@ -7,14 +7,16 @@
 body {
     background-color: bisque;
     font-family: 'Roboto';
+}
 
 .header {
     margin: 20px;
     padding: 20px;
     border-radius: 10px;
-    background-color: gold;
+    background-color: #1F2937;
     display: flex;
     font-size: 20px;
+    color: #E5E7EB;
 }
 
 .header ul {
@@ -30,8 +32,49 @@ body {
     margin-right: auto;
     display: flex;
 }
+
 .right-links {
     display: flex;
     gap: 20px;
 }
 
+.hero {
+    display: flex;
+    margin: 20px;
+    padding: 20px;
+    background-color: #1F2937;
+}
+
+.hero-text
+.hero-image {
+    flex: 1;
+}
+
+.hero-text h3 {
+    font-size: 48px;
+    font: 900;
+    color: #F9FAF8;
+    margin: 3px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #E5E7EB;
+    margin: 5px;
+}
+
+.hero-text button {
+    background-color: #3882F6;
+    color :#E5E7EB;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+}
